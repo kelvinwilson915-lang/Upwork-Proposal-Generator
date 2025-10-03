@@ -1,0 +1,88 @@
+{
+  "entries": [
+    {
+      "id": "kb1",
+      "category": "Web Development",
+      "job_snippet": "We need a skilled React developer to build a responsive landing page from a Figma design. The page should be pixel-perfect, fast-loading, and include a contact form. We'll provide all assets and the Figma file.",
+      "tags": ["react", "figma", "landing-page", "frontend"],
+      "skills": ["React", "TypeScript", "Tailwind CSS", "Figma", "Next.js"]
+    },
+    {
+      "id": "kb2",
+      "category": "Graphic Design",
+      "job_snippet": "Looking for a creative graphic designer to create a new logo and a complete brand identity kit for our startup. This includes color palette, typography, and logo usage guidelines. Our company is in the eco-friendly consumer goods space.",
+      "tags": ["logo-design", "branding", "illustrator", "figma"],
+      "skills": ["Logo Design", "Brand Identity", "Adobe Illustrator", "Typography", "Color Theory"]
+    },
+    {
+      "id": "kb3",
+      "category": "Content Writing",
+      "job_snippet": "We need an experienced SEO content writer to produce a series of 10 blog posts for our tech blog. Each post should be 1500-2000 words, well-researched, and optimized for specific keywords that we will provide. Topics relate to cloud computing and DevOps.",
+      "tags": ["seo", "blogging", "content-writing", "tech"],
+      "skills": ["SEO Writing", "Content Strategy", "Keyword Research", "Technical Writing", "Blogging"]
+    },
+    {
+      "id": "kb4",
+      "category": "Mobile Development",
+      "job_snippet": "Seeking a Flutter developer to build a cross-platform mobile app for iOS and Android. The app is a simple task manager with user authentication and data sync via Firebase. UI/UX designs will be provided.",
+      "tags": ["flutter", "mobile-app", "firebase", "dart"],
+      "skills": ["Flutter", "Dart", "Firebase", "Mobile Development", "State Management"]
+    },
+    {
+      "id": "kb5",
+      "category": "UI/UX Design",
+      "job_snippet": "Our e-commerce website needs a UI/UX refresh. We need a designer to analyze our current user flow, identify pain points, and propose and design a new, more intuitive interface. Deliverable is a high-fidelity prototype in Figma.",
+      "tags": ["ui-ux", "figma", "e-commerce", "user-research"],
+      "skills": ["UI/UX Design", "Figma", "Prototyping", "User Research", "Conversion Rate Optimization"]
+    },
+    {
+      "id": "kb6",
+      "category": "Backend Development",
+      "job_snippet": "We are looking for a Node.js developer to build a REST API for our new social media application. The API should handle user profiles, posts, and comments. Experience with Express.js, MongoDB, and JWT for authentication is required.",
+      "tags": ["nodejs", "rest-api", "mongodb", "backend"],
+      "skills": ["Node.js", "Express.js", "MongoDB", "REST APIs", "JWT Authentication"]
+    },
+    {
+      "id": "kb7",
+      "category": "Project Management",
+      "job_snippet": "We need a certified Scrum Master to help our development team implement agile methodologies. You will be responsible for facilitating sprint planning, daily stand-ups, and retrospectives. Experience with Jira is a must.",
+      "tags": ["agile", "scrum", "project-management", "jira"],
+      "skills": ["Scrum", "Agile Methodologies", "Jira", "Team Facilitation", "Project Management"]
+    },
+    {
+      "id": "kb8",
+      "category": "Data Science",
+      "job_snippet": "Hiring a data scientist to analyze customer churn data and build a predictive model. The ideal candidate has strong experience with Python, Pandas, Scikit-learn, and data visualization libraries like Matplotlib or Seaborn.",
+      "tags": ["data-science", "python", "machine-learning", "prediction"],
+      "skills": ["Python", "Pandas", "Scikit-learn", "Machine Learning", "Data Visualization"]
+    },
+    {
+      "id": "kb9",
+      "category": "Web Development",
+      "job_snippet": "We're migrating our old WordPress site to a modern headless setup using Next.js and a CMS like Strapi or Sanity. We need a developer to lead this project, from setting up the CMS to building the frontend.",
+      "tags": ["nextjs", "headless-cms", "strapi", "react"],
+      "skills": ["Next.js", "Headless CMS", "React", "API Integration", "WordPress Migration"]
+    },
+    {
+      "id": "kb10",
+      "category": "Marketing",
+      "job_snippet": "Looking for a digital marketing expert to manage our Google Ads and Facebook Ads campaigns. The goal is to increase lead generation while maintaining a target CPA. You should be able to provide weekly performance reports.",
+      "tags": ["digital-marketing", "google-ads", "facebook-ads", "ppc"],
+      "skills": ["PPC", "Google Ads", "Facebook Ads", "Campaign Management", "Conversion Tracking"]
+    },
+    {
+      "id": "kb11",
+      "category": "Video Editing",
+      "job_snippet": "We have raw footage from a recent corporate event (about 3 hours) and need a video editor to create a 2-3 minute highlight reel. This will involve color correction, audio mixing, and adding some simple motion graphics.",
+      "tags": ["video-editing", "adobe-premiere", "after-effects"],
+      "skills": ["Adobe Premiere Pro", "Video Editing", "Color Grading", "Audio Mixing", "Motion Graphics"]
+    },
+    {
+      "id": "kb12",
+      "category": "DevOps",
+      "job_snippet": "We need a DevOps engineer to set up a CI/CD pipeline for our web application using GitHub Actions and deploy to AWS Elastic Beanstalk. Experience with Docker and infrastructure as code (Terraform) is a plus.",
+      "tags": ["devops", "ci-cd", "aws", "docker", "github-actions"],
+      "skills": ["AWS", "CI/CD", "GitHub Actions", "Docker", "Terraform"]
+    }
+  ]
+}
