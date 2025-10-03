@@ -1,6 +1,6 @@
 'use client';
 
-import { useFormState } from 'react-dom';
+import { useActionState } from 'react';
 import type { KnowledgeBaseEntry, GeneratorState } from '@/lib/types';
 import { generateProposalAction } from '@/app/actions';
 import InputPanel from '@/components/input-panel';
@@ -20,7 +20,7 @@ type ProposalGeneratorProps = {
 export default function ProposalGenerator({
   sampleJobs,
 }: ProposalGeneratorProps) {
-  const [state, formAction] = useFormState(generateProposalAction, initialState);
+  const [state, formAction] = useActionState(generateProposalAction, initialState);
 
   return (
     <form
