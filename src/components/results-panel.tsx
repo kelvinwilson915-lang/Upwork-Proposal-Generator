@@ -206,7 +206,7 @@ ${proposal.closing}
             <p>{proposal.timeline}</p>
         </ProposalCard>
         <ProposalCard title="Price Suggestion" icon={<DollarSign />}>
-            <p><Badge variant="secondary" className="capitalize mr-2">{price_suggestion.type}</Badge> {price_suggestion.amount}</p>
+            <div><Badge variant="secondary" className="capitalize mr-2">{price_suggestion.type}</Badge> {price_suggestion.amount}</div>
         </ProposalCard>
       </div>
 
